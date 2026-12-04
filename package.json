@@ -1,0 +1,42 @@
+{
+  "name": "@nel/cern-ohl-artifacts",
+  "version": "0.1.0",
+  "description": "从上传表单生成 CERN-OHL LICENSE 与 README.md 的零依赖生成器",
+  "type": "module",
+  "license": "MIT",
+  "author": "Nijigen Engineering Lab (二次方工程部)",
+  "keywords": [
+    "cern-ohl",
+    "license",
+    "readme",
+    "open-hardware",
+    "artifact-generator"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "files": [
+    "src",
+    "licenses",
+    "scripts",
+    "examples",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "demo": "node examples/demo.mjs",
+    "embed": "node scripts/embed-licenses.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
